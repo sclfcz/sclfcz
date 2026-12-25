@@ -108,7 +108,7 @@ Every upstream project that has merged one of my pull requests, whatever its siz
 | Project | ★ | Language | Merged |
 | :-- | --: | :-- | --: |
 | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow) | 86.8k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 9 |
-| [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | 62.2k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 1 |
+| [`crewAIInc/crewAI`](https://github.com/crewAIInc/crewAI) | 62.3k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 1 |
 | [`agno-agi/agno`](https://github.com/agno-agi/agno) | 43.6k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 1 |
 | [`PrefectHQ/fastmcp`](https://github.com/PrefectHQ/fastmcp) | 29.1k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 2 |
 | [`deepset-ai/haystack`](https://github.com/deepset-ai/haystack) | 27.3k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 1 |
@@ -119,7 +119,7 @@ Every upstream project that has merged one of my pull requests, whatever its siz
 | [`Tencent-Hunyuan/Hy-Memory`](https://github.com/Tencent-Hunyuan/Hy-Memory) | 1.9k | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | 2 |
 | [`llm-d/llm-d-inference-sim`](https://github.com/llm-d/llm-d-inference-sim) | 264 | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | 1 |
 
-<sub>Merges only; every upstream project that merged a pull request is listed, whatever its size. Checked automatically by [.github/workflows/refresh.yml](.github/workflows/refresh.yml); last change 2026-12-25 08:55 UTC.</sub>
+<sub>Merges only; every upstream project that merged a pull request is listed, whatever its size. Checked automatically by [.github/workflows/refresh.yml](.github/workflows/refresh.yml); last change 2026-12-25 16:29 UTC.</sub>
 <!-- merged-prs:end -->
 
 ## Tech
